@@ -1,0 +1,3 @@
+<h2>{{ item.title }}</h2>
+<p>{{ item.city }}, {{ item.starts_at|date:"d.m.Y H:i" }}</p>
+<small>{% if item.price %}{{ item.price }} so'm{% else %}Bepul{% endif %}, bo'sh joy: {{ item.free_seats }}</small>
